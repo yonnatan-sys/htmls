@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prueba Diagnóstica Integral - Sesión 1</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header class="header">
+        <div class="header-content">
+            <h1 class="logo-text">✨ ConSentir con la Tecnología</h1>
+            <p class="subtitle">Universidad El Bosque - Adulto Mayor Usaquén</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <div class="welcome-box glass">
+            <h2>Prueba Diagnóstica Integral</h2>
+            <p>¡Bienvenido! Este cuestionario nos ayudará a conocer su nivel actual con la tecnología para adaptar
+                nuestras clases a lo que realmente necesita. <strong>¡No hay respuestas malas!</strong></p>
+        </div>
+
+        <!-- El formulario enviará los datos a este correo a través de FormSubmit -->
+        <form id="diagnostic-form" action="https://formsubmit.co/kcardenasc@unbosque.edu.co" method="POST">
+            <!-- Configuraciones extras para que llegue más limpio y sin Captcha -->
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_subject" value="Resultados - Prueba Diagnóstica Adulto Mayor">
+            <input type="hidden" name="_template" value="table">
+
+            <!-- Personal Data Section -->
+            <section class="form-section glass" id="personal-data">
+                <div class="section-header">
+                    <span class="icon">👤</span>
+                    <h3>Datos Personales</h3>
+                </div>
+
+                <div class="form-group row-inputs">
+                    <div class="input-half">
+                        <label for="firstName">Nombre(s):</label>
+                        <input type="text" id="firstName" name="Nombres" placeholder="Ej. María" required>
+                    </div>
+                    <div class="input-half">
+                        <label for="lastName">Apellido(s):</label>
+                        <input type="text" id="lastName" name="Apellidos" placeholder="Ej. Gómez" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="idNumber">Número de Cédula (C.C.):</label>
+                    <input type="text" id="idNumber" name="Cedula" placeholder="Ej. 12345678" required>
+                </div>
+            </section>
+
+            <!-- Theoretical Section (Basic) -->
+            <section class="form-section glass" id="theoretical-part-1">
+                <div class="section-header">
+                    <span class="icon">💭</span>
+                    <h3>Parte Teórica 1: Saberes y Miedos Iniciales</h3>
+                </div>
+
+                <!-- Q1 Basic -->
+                <div class="question-item">
+                    <label class="question-text">1. ¿Qué es lo que más le da miedo o inseguridad al usar la tecnología
+                        (celular o computador)?</label>
+                    <textarea name="1_MiedoInseguridad" rows="3" placeholder="Escriba su respuesta aquí..."></textarea>
+                </div>
+
+                <!-- Q2 Basic -->
+                <div class="question-item">
+                    <label class="question-text">2. ¿Con qué frecuencia utiliza su teléfono celular actualmente?</label>
+                    <div class="radio-group">
+                        <label class="radio-label"><input type="radio" name="2_FrecuenciaUso" value="Todos los días">
+                            Todos los días</label>
+                        <label class="radio-label"><input type="radio" name="2_FrecuenciaUso"
+                                value="Algunas veces por semana"> Algunas veces por semana</label>
+                        <label class="radio-label"><input type="radio" name="2_FrecuenciaUso" value="Rara vez"> Rara
+                            vez</label>
+                        <label class="radio-label"><input type="radio" name="2_FrecuenciaUso" value="Nunca">
+                            Nunca</label>
+                    </div>
+                </div>
+
+                <!-- Q3 Basic -->
+                <div class="question-item">
+                    <label class="question-text">3. ¿Qué le gustaría aprender a hacer principalmente con su celular o
+                        computador al finalizar este curso?</label>
+                    <textarea name="3_MetaAprendizaje" rows="3"
+                        placeholder="Ej. Llamar a mi familia, usar WhatsApp..."></textarea>
+                </div>
+
+                <!-- Q4 Basic -->
+                <div class="question-item">
+                    <label class="question-text">4. Si recibe un mensaje de un número desconocido en WhatsApp
+                        ofreciéndole un premio, ¿Qué debe hacer?</label>
+                    <div class="radio-group">
+                        <label class="radio-label"><input type="radio" name="4_MensajeDesconocido"
+                                value="Ignorarlo y borrarlo"> Ignorarlo y borrarlo</label>
+                        <label class="radio-label"><input type="radio" name="4_MensajeDesconocido"
+                                value="Responder para ver qué es"> Responder para ver qué es</label>
+                        <label class="radio-label"><input type="radio" name="4_MensajeDesconocido"
+                                value="Abrir el enlace que me enviaron"> Abrir el enlace que me enviaron</label>
+                    </div>
+                </div>
+
+                <!-- Q5 Basic -->
+                <div class="question-item">
+                    <label class="question-text">5. ¿Para qué nos sirve principalmente la aplicación de
+                        WhatsApp?</label>
+                    <div class="radio-group">
+                        <label class="radio-label"><input type="radio" name="5_UsoWhatsApp" value="Ver televisión"> Ver
+                            televisión</label>
+                        <label class="radio-label"><input type="radio" name="5_UsoWhatsApp"
+                                value="Enviar mensajes, fotos y hacer llamadas"> Enviar mensajes, fotos y hacer
+                            llamadas</label>
+                        <label class="radio-label"><input type="radio" name="5_UsoWhatsApp" value="Limpiar el celular">
+                            Limpiar el celular</label>
+                    </div>
+                </div>
+
+                <!-- Q6 Basic -->
+                <div class="question-item">
+                    <label class="question-text">6. ¿Alguien le ha enseñado a usar su celular o computador antes? (Si es
+                        así, ¿cómo fue la experiencia?)</label>
+                    <textarea name="6_ExperienciaPrevia" rows="3" placeholder="Escriba su respuesta aquí..."></textarea>
+                </div>
+            </section>
+
+            <!-- Theoretical Section (Advanced) -->
+            <section class="form-section glass" id="theoretical-part-2">
+                <div class="section-header">
+                    <span class="icon">💡</span>
+                    <h3>Parte Teórica 2: Diagnóstico de Criterio Avanzado</h3>
+                </div>
+
+                <!-- Q7 Advanced -->
+                <div class="question-item">
+                    <label class="question-text">7. (Conexiones): ¿Sabe cómo conectarse a una red Wi-Fi y qué
+                        información necesita para hacerlo? (Explique brevemente el proceso).</label>
+                    <textarea name="7_WiFi" rows="3" placeholder="Escriba su respuesta aquí..."></textarea>
+                </div>
+
+                <!-- Q8 Advanced -->
+                <div class="question-item">
+                    <label class="question-text">8. (Resolución de problemas): Si su celular le indica que "No hay
+                        espacio de almacenamiento suficiente", ¿qué acciones tomaría usted para solucionarlo de forma
+                        segura?</label>
+                    <textarea name="8_Almacenamiento" rows="3" placeholder="Escriba su respuesta aquí..."></textarea>
+                </div>
+
+                <!-- Q9 Advanced -->
+                <div class="question-item">
+                    <label class="question-text">9. (Seguridad y Criterio): ¿Cómo distingue una página web, un correo o
+                        un mensaje de WhatsApp que es seguro de uno que es una estafa o fraude?</label>
+                    <textarea name="9_SeguridadAvanzada" rows="3" placeholder="Escriba su respuesta aquí..."></textarea>
+                </div>
+
+                <!-- Q10 Advanced -->
+                <div class="question-item">
+                    <label class="question-text">10. (Trámites Digitales): ¿Utiliza correo electrónico (como Gmail o
+                        Outlook)? Si es así, ¿qué trámites o procesos bancarios/médicos suele hacer por
+                        internet?</label>
+                    <textarea name="10_TramitesCorreo" rows="3" placeholder="Escriba su respuesta aquí..."></textarea>
+                </div>
+
+                <!-- Q11 Advanced -->
+                <div class="question-item">
+                    <label class="question-text">11. (Ubicación espacial digital): Cuando necesita buscar la dirección
+                        de un lugar al que nunca ha ido, ¿qué aplicación utiliza y cómo la maneja?</label>
+                    <textarea name="11_GPSUbicacion" rows="3" placeholder="Escriba su respuesta aquí..."></textarea>
+                </div>
+
+                <!-- Q12 Advanced -->
+                <div class="question-item">
+                    <label class="question-text">12. (Tendencias TEC): ¿Ha interactuado alguna vez, o sabe qué es la
+                        Inteligencia Artificial o los asistentes de voz (ej. Siri, Asistente de Google,
+                        ChatGPT)?</label>
+                    <textarea name="12_InteligenciaArtificial" rows="3"
+                        placeholder="Escriba su respuesta aquí..."></textarea>
+                </div>
+            </section>
+
+            <!-- Practical Section -->
+            <section class="form-section glass" id="practical-part">
+                <div class="section-header">
+                    <span class="icon">📱</span>
+                    <h3>Parte Práctica: Evaluación Observacional en Vivo</h3>
+                    <p class="section-desc">Instrucción para el equipo: Pida a la persona que realice la acción en su
+                        propio dispositivo y registre el resultado.</p>
+                </div>
+
+                <!-- Q13 -->
+                <div class="question-item">
+                    <label class="question-text">13. (Gestión del Dispositivo): Ingrese a la "Configuración" (Ajustes)
+                        de su celular. Disminuya el brillo de la pantalla a la mitad y desactive/active los datos
+                        móviles.</label>
+                    <div class="radio-group row-layout">
+                        <label class="radio-button-label"><input type="radio" name="13_GestiónDispositivo"
+                                value="Lo logró solo"> <span>✅ Lo logró solo</span></label>
+                        <label class="radio-button-label"><input type="radio" name="13_GestiónDispositivo"
+                                value="Con indicaciones"> <span>🤝 Con indicaciones</span></label>
+                        <label class="radio-button-label"><input type="radio" name="13_GestiónDispositivo"
+                                value="No lo logró"> <span>❌ No lo logró</span></label>
+                        <label class="radio-button-label"><input type="radio" name="13_GestiónDispositivo"
+                                value="No conoce la función"> <span>❓ No conoce la función</span></label>
+                    </div>
+                </div>
+
+                <!-- Q14 -->
+                <div class="question-item">
+                    <label class="question-text">14. (Gestión de Contactos): Agregue un nuevo contacto en su teléfono
+                        con el nombre "Taller Usaquén" y un número X. Seguidamente, búsquelo en WhatsApp y envíele un
+                        texto.</label>
+                    <div class="radio-group row-layout">
+                        <label class="radio-button-label"><input type="radio" name="14_ContactosWhatsApp"
+                                value="Lo logró solo"> <span>✅ Lo logró solo</span></label>
+                        <label class="radio-button-label"><input type="radio" name="14_ContactosWhatsApp"
+                                value="Con indicaciones"> <span>🤝 Con indicaciones</span></label>
+                        <label class="radio-button-label"><input type="radio" name="14_ContactosWhatsApp"
+                                value="No lo logró"> <span>❌ No lo logró</span></label>
+                        <label class="radio-button-label"><input type="radio" name="14_ContactosWhatsApp"
+                                value="No conoce la función"> <span>❓ No conoce la función</span></label>
+                    </div>
+                </div>
+
+                <!-- Q15 -->
+                <div class="question-item">
+                    <label class="question-text">15. (Navegación Web): Abra el navegador del celular (Chrome/Safari),
+                        busque la farmacia o supermercado más cercano a su ubicación y abra el primer resultado
+                        válido.</label>
+                    <div class="radio-group row-layout">
+                        <label class="radio-button-label"><input type="radio" name="15_Navegación"
+                                value="Lo logró solo"> <span>✅ Lo logró solo</span></label>
+                        <label class="radio-button-label"><input type="radio" name="15_Navegación"
+                                value="Con indicaciones"> <span>🤝 Con indicaciones</span></label>
+                        <label class="radio-button-label"><input type="radio" name="15_Navegación" value="No lo logró">
+                            <span>❌ No lo logró</span></label>
+                        <label class="radio-button-label"><input type="radio" name="15_Navegación"
+                                value="No conoce la función"> <span>❓ No conoce la función</span></label>
+                    </div>
+                </div>
+
+                <!-- Q16 -->
+                <div class="question-item">
+                    <label class="question-text">16. (Gestión de Correo): Abra la aplicación de correo electrónico,
+                        escriba un mensaje nuevo a `taller@ejemplo.com` colocando en el "Asunto" su nombre, y
+                        envíelo.</label>
+                    <div class="radio-group row-layout">
+                        <label class="radio-button-label"><input type="radio" name="16_Correo" value="Lo logró solo">
+                            <span>✅ Lo logró solo</span></label>
+                        <label class="radio-button-label"><input type="radio" name="16_Correo" value="Con indicaciones">
+                            <span>🤝 Con indicaciones</span></label>
+                        <label class="radio-button-label"><input type="radio" name="16_Correo" value="No lo logró">
+                            <span>❌ No lo logró</span></label>
+                        <label class="radio-button-label"><input type="radio" name="16_Correo"
+                                value="No conoce la función"> <span>❓ No conoce la función</span></label>
+                    </div>
+                </div>
+
+                <!-- Q17 -->
+                <div class="question-item">
+                    <label class="question-text">17. (Multimedia/Archivos): Tome una foto del teclado del computador,
+                        compártala por WhatsApp y luego elimine la foto de la Galería de su celular.</label>
+                    <div class="radio-group row-layout">
+                        <label class="radio-button-label"><input type="radio" name="17_Multimedia"
+                                value="Lo logró solo"> <span>✅ Lo logró solo</span></label>
+                        <label class="radio-button-label"><input type="radio" name="17_Multimedia"
+                                value="Con indicaciones"> <span>🤝 Con indicaciones</span></label>
+                        <label class="radio-button-label"><input type="radio" name="17_Multimedia" value="No lo logró">
+                            <span>❌ No lo logró</span></label>
+                        <label class="radio-button-label"><input type="radio" name="17_Multimedia"
+                                value="No conoce la función"> <span>❓ No conoce la función</span></label>
+                    </div>
+                </div>
+
+                <!-- Q18 -->
+                <div class="question-item">
+                    <label class="question-text">18. (Búsqueda Específica): Abra YouTube, busque un video de una noticia
+                        de la última semana y reprodúzcalo ampliando la pantalla.</label>
+                    <div class="radio-group row-layout">
+                        <label class="radio-button-label"><input type="radio" name="18_YouTube" value="Lo logró solo">
+                            <span>✅ Lo logró solo</span></label>
+                        <label class="radio-button-label"><input type="radio" name="18_YouTube"
+                                value="Con indicaciones"> <span>🤝 Con indicaciones</span></label>
+                        <label class="radio-button-label"><input type="radio" name="18_YouTube" value="No lo logró">
+                            <span>❌ No lo logró</span></label>
+                        <label class="radio-button-label"><input type="radio" name="18_YouTube"
+                                value="No conoce la función"> <span>❓ No conoce la función</span></label>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Submit Button -->
+            <div class="submit-container">
+                <button type="submit" class="submit-btn" id="submitBtn">
+                    Enviar y Guardar Datos ☁️
+                </button>
+                <p class="status-message" id="statusMessage" style="margin-top: 1rem;"></p>
+            </div>
+
+        </form>
+
+        <!-- Success Modal -->
+        <div id="successModal" class="modal hidden">
+            <div class="modal-content glass">
+                <div class="modal-icon">🎉</div>
+                <h2>¡Excelente trabajo!</h2>
+                <p>Las respuestas han sido enviadas correctamente al correo de coordinación.</p>
+                <button id="closeModal" class="primary-btn">Evaluar a otra persona</button>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Hecho con 💜 por el equipo de ConSentir con la Tecnología</p>
+    </footer>
+
+    <!-- JS Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

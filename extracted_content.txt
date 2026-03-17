@@ -1,0 +1,1002 @@
+--- PDF CONTENT ---
+ConSentir con la tecnología  
+Facultad de Ingeniería  
+Programa de Ingeniería de Sistemas  
+ 
+PLAN DE TRABAJO DE MICROPROYECTO  
+ 
+Periodo:  1 periodo académico del 2026  
+Fecha : 04/03/2026  
+LECTORES: Juan Camilo Méndez Ruiz, David Jose Salazar Mora, Felipe Mejía Alvarado, Karol 
+Vanessa Cárdenas Chavarrio, Julián David Poveda Cristancho, Jesús Daniel Torralba Cárdenas, 
+Edier Ernesto Espinoza Díaz, Consuelo Serna(Líder de la comunidad)  
+ 
+APROBADO POR: Edier Ernesto Espinoza Díaz  
+COMUNIDAD:  Adulto mayor Usaquén (martes 2 pm)  
+ESTUDIANTES 
+LABOR SOCIAL:  Juan Camilo Méndez Ruiz  
+David Jose Salazar Mora  
+Felipe Mejía Alvarado  
+Karol Vanessa Cárdenas Chavarrio  
+Julián David Poveda Cristancho  
+Jesús Daniel Torralba Cárdenas  
+ANÁLISIS DEL PROBLEMA  
+El problema central es la situación de soledad acompañada por una baja adaptación al uso 
+de tecnologías digitales por parte de los adultos mayores de la localidad de Usaquén debido 
+a esta situación decidimos tener tres niveles de prioridad de las consecuen cias.  
+1. Prioridad alta:  
+• Aislamiento social prolongado  
+• Deterioro emocional con emociones como tristeza, depresión o sensación de 
+inutilidad  
+• Dependencia excesiva de terceros para trámites digitales  
+2. prioridad media:  
+• Exclusión digital  
+• Vulnerabilidad ante estafas tecnológicas  
+• Perdida de autonomía  
+3. prioridad baja (aún se mantiene su relevancia en el proyecto)  
+• Baja autoestima frente a generaciones jóvenes  
+• Resistencia futura a cualquier innovación tecnológica  
+ 
+Además de esto también definimos tres tipos de causales del problema  
+ 
+1.Causas estructurales:  
+• Falta de acompañamiento en el aprendizaje tecnológico  
+• Brecha generacional  
+• Hay pocos espacios comunitarios para la integración de los adultos mayores  
+2. Causa sociales:  
+• Familiares ausentes debido al poco tiempo que deja la rutina  
+ConSentir con la tecnología  
+Facultad de Ingeniería  
+Programa de Ingeniería de Sistemas  
+• Jubilación y perdida de redes laborales  
+• Constantes cambios en la tecnología  
+3. Causas individuales  
+• Miedo a generar daños a los dispositivos  
+• Baja confianza a sus posibles conocimientos de tecnología  
+• Experiencias previas frustrantes  
+ 
+En las reuniones de grupo que hemos tenido, decidimos clasificar las soluciones según los 
+problemas que hemos identificado  
+ 
+1.Solucion formativas  
+• Talleres en la universidad para conocer el uso básico del celular pues es el 
+dispositivo personal más cercano (llamadas, uso de WhatsApp, uso de IA, Uso de 
+YouTube, uso de la aplicación de Radio, descubrir gustos para personalizar la 
+experiencia con aplica ciones de interés)  
+• Introducciones al uso del computador (navegación mediante buscadores, 
+acercamientos a los entornos digitales)  
+• Apoyo en la realización de trámites digitales reales solicitados por los Adultos 
+Mayores . 
+2.Soluciones psicosociales  
+• Generar sentido de pertenencia con el grupo actual  
+• Espacios para conversar antes y después de cada taller  
+• Ayuda por parte de nosotros los jóvenes para entendimiento de la tecnología y ellos 
+nos comunican sus experiencias  
+3. Soluciones preventivas  
+• En los talleres dados se fundamenta en los conceptos de quitar los mitos y poner las 
+verdades sobre la tecnología  
+• Apoyo con herramientas audiovisuales (diapositivas, videos, infografías)  
+• Línea de apoyo personalizada  
+ 
+ 
+Dentro de todo el contexto que se nos dio sobre la comunidad entendemos que este no es 
+solo un taller de cómo usar un computador o un celular, es una forma en la que podemos 
+ayudar a nuestros adultos a cambiar su perspectiva sobre su situación actual y por  lo tanto 
+mejorar su calidad de vida, por ello definimos la siguiente hipótesis  
+ 
+Hipótesis  
+ 
+Con la implementación del curso de adaptación y acompañamiento tecnológico para adultos 
+mayores en situación de soledad y con bajo conocimiento en tecnología, realizado en la 
+sede de Usaquén de la universidad del bosque priorizando en este el enfoque al mo delo 
+biopsicosocial, se reducirá el aislamiento social y se aumentará la autonomía digital y 
+emocional de los adultos mayores de la localidad.  
+ 
+JUSTIFICACION:  
+  
+1. El proyecto promueve el uso de las TIC para el desarrollo social y comunitario. Se 
+enfoca en la apropiación tecnológica en adultos mayores y en el uso educativo de 
+las herramientas digitales.  
+ConSentir con la tecnología  
+Facultad de Ingeniería  
+Programa de Ingeniería de Sistemas  
+ 
+2. El micro proyecto aplica un enfoque centrado en la persona, partiendo de 
+necesidades reales de la comunidad. Los adultos mayores participan activamente 
+en su proceso de aprendizaje.  
+ 
+3. El proyecto atiende problemas como el aislamiento social, la dependencia para 
+trámites digitales y la vulnerabilidad ante estafas  
+ 
+4. El micro proyecto adopta un diseño participativo y flexible, entendiendo que el 
+proceso no es lineal ni rígido, sino dinámico y construido a partir del diálogo con la 
+comunidad. Por ello, los talleres se ajustan según las necesidades, ritmos y 
+retroaliment ación de los adultos mayores, quienes no son vistos como “clientes”, 
+sino como actores activos en la toma de decisiones y construcción del proceso.  
+ALCANCE:  
+Diseñar e implementar un programa educativo y formativo en el acompañamiento 
+tecnológico y uso de diferentes herramientas tecnológicas, dirigido a adultos mayores, en 
+gran parte en una situación de soledad y con baja formación tecnológica en la localidad d e 
+Usaquén. Incluyendo talleres básicos sobre uso de celular y computador, donde los 
+principales interesados son los adultos mayores. Se ejecutará con recursos disponibles, 
+material audiovisual y dispositivos personales de los participantes.  
+ 
+Más allá del aprendizaje tecnológico básico, se busca con el proyecto promover la 
+adaptación a las tecnologías digitales como herramientas para fortalecer la autonomía de 
+los adultos mayores, y así poder fomentar la interacción social entre ellos, generand o 
+espacios de conversación, acompañamiento y aprendizaje colectivo.  
+ 
+Para la realización de las sesiones se usarán recursos disponibles como material 
+audiovisual: presentaciones e infografías cuando sea necesario, así como los dispositivos 
+personales de los participantes, priorizando una metodología práctica, participativa y 
+adaptada a los ritmos de aprendizaje de los adultos mayores.  
+ 
+Asimismo, los talleres se podrán ajustar según las necesidades, intereses y 
+retroalimentación de los participantes durante el desarrollo de las sesiones, entendiendo 
+que el proceso de aprendizaje será progresivo, ya que cada persona tiene sus diferentes 
+tiempos de adaptación y diferentes conocimientos previos. Nos enfocaremos principalmente 
+en el desarrollo de habilidades digitales básicas y en el acompañamiento en el uso cotidiano 
+de la tecnología.  
+ 
+OBJETIVO GENERAL:  
+ 
+Acompañar a los adultos mayores de Usaquén en el aprendizaje y uso de herramientas 
+tecnológicas, para que se sientan más seguros, autónomos y conectados con los demás.  
+ 
+OBJETIVOS ESPECIFICOS:  
+• Conocer cuáles son sus dificultades, miedos y necesidades frente a la tecnología, 
+para trabajar desde ahí y no desde supuestos.  
+ConSentir con la tecnología  
+Facultad de Ingeniería  
+Programa de Ingeniería de Sistemas  
+• Enseñar el uso básico del celular y el computador de manera práctica y paciente, 
+aplicándolo a cosas que realmente usen en su día a día (llamadas, WhatsApp, 
+búsquedas en internet, YouTube y trámites digitales).  
+• Generar espacios para conversar y compartir experiencias antes y después de cada 
+taller, fortaleciendo la confianza y el sentido de grupo.  
+• Ayudarles a perder el miedo a los dispositivos y explicarles cómo evitar estafas o 
+riesgos en internet.  
+• Observar y reflexionar sobre los cambios que se vayan dando en su confianza, 
+participación y autonomía al finalizar el proceso.  
+METODOLOGIA:  
+La metodología del micro -proyecto se desarrollará mediante una estructura de trabajo 
+organizada por fases, permitiendo planificar, ejecutar y evaluar las actividades de 
+acompañamiento tecnológico dirigidas a los adultos mayores de la localidad de Usaquén.  
+Fase 1. Diagnóstico y acercamiento a la comunidad:  
+ En esta fase se realizarán conversaciones iniciales con los adultos mayores para identificar 
+sus necesidades, dificultades y miedos frente al uso de la tecnología. Esto permitirá conocer 
+su nivel de conocimiento previo y orientar los talleres hacia situac iones reales de su vida 
+cotidiana.  
+Fase 2. Diseño de los talleres:  
+ Con base en la información obtenida en el diagnóstico, se organizarán los contenidos de 
+los talleres y los materiales de apoyo, como presentaciones. Los temas se enfocarán en el 
+uso básico del celular y del computador, el uso de aplicaciones como WhatsApp , 
+navegación en internet y recomendaciones para evitar estafas digitales.  
+Fase 3. Implementación de las sesiones:  
+ Los talleres se desarrollarán de manera práctica y participativa, utilizando principalmente 
+los dispositivos personales de los participantes. Durante las sesiones se brindará 
+acompañamiento cercano para resolver dudas y apoyar a los adultos mayores en el uso 
+cotidiano de la tecnología.  
+Fase 4. Refuerzo mediante tareas prácticas:  
+ Después de cada sesión se propondrán pequeñas tareas o ejercicios para que los adultos 
+mayores practiquen lo aprendido durante la semana, como enviar un mensaje por 
+WhatsApp, buscar un video en YouTube o realizar una búsqueda en internet. Estas 
+actividade s permitirán reforzar el aprendizaje y fomentar la confianza en el uso de la 
+tecnología.  
+ 
+TECNOLOGÍAS PARTICIPANTES  
+Para el desarrollo de este micro -proyecto contaremos con diferentes tecnologías ya sea 
+para el desarrollo de nuestra clase y presentaciones, además como material didáctico para 
+los señores de la tercera edad, que apoyen el desarrollo de los talleres y acti vidades y 
+además que puedan facilitar la comunicación y seguimiento del grupo de trabajo. 
+Tecnologías que participan como herramientas de aprendizaje y acompañamiento, 
+ConSentir con la tecnología  
+Facultad de Ingeniería  
+Programa de Ingeniería de Sistemas  
+anteriormente mencionado para los adultos mayores beneficiarios como para el equipo de 
+trabajo que realizan los talleres y actividades.  
+Tecnologías utilizadas para el desarrollo de la clase:  
+Son tecnologías utilizadas por el equipo de trabajo del micro -proyecto para planear, explicar 
+y apoyar pedagógicamente los talleres y actividades, para facilitar es aprendizaje de los 
+adultos mayores  
+ 
+1. Presentaciones digitales: Se utilizarán herramientas como Canva o Microsoft 
+PowerPoint para explicar los contenidos de cada sesión, y además el desarrollo de 
+actividades y talleres.  
+ 
+Permitirá mostrar el contenido además de imágenes y ejemplos visuales, lo que 
+facilita que comprendan los conceptos de forma más clara y estructurada  
+ 
+2. Recursos audiovisuales: Ayudaran a explicar de forma visual el funcionamiento de 
+aplicaciones y herramientas, permitiendo que los adultos observen ejemplos 
+prácticos para un taller o actividad, que se quiera realizar.  
+ 
+3. Grupo de WhatsApp: La comunicación entre los adultos mayores es importante tanto 
+para avisos de clase, o si llega a pasar algun problema. Esta herramienta permitiran 
+una comunicaciòn entre todos los participantes.  
+ 
+Tecnologías de desarrollo y aprendizaje para los adultos mayores: Permiten el 
+desarrollo de las capacidades de aprendizaje del adulto mayor, con el objetivo de mejorar 
+de manera su autonomía digital, su comunicación y acceso a información en línea.  
+ 
+1. Teléfonos celulares: Al ser el dispositivo más cercano y personal del adulto mayor, 
+se convierte en el punto de entrada a la alfabetización digital. Su participación incluye 
+el aprendizaje de llamadas, WhatsApp, YouTube, aplicaciones de radio y de interés 
+personal, e inteligen cia artificial conversacional. Actúa como herramienta de 
+reducción del aislamiento social al facilitar comunicación directa con familia y 
+comunidad.  
+2. Computadores: Tecnología complementaria para la navegación por internet y 
+acceso a trámites institucionales (salud, pensión, bancos). Participa como tecnología 
+de autonomía administrativa, atacando directamente la dependencia excesiva de 
+terceros para diligencias digita les. 
+3. Navegadores Web: La navegación web y el uso de motores de búsqueda como 
+Google Search permitirán que los adultos mayores aprendan a encontrar 
+información útil en internet de manera sencilla. Durante los talleres se les enseñará 
+cómo realizar búsquedas relacionadas con sus intereses o necesidades cotidianas, 
+como noticias, recetas o direcciones. También se abordarán aspectos básicos para 
+reconocer páginas confiables y evitar riesgos en línea. De esta forma, se busca 
+fortalecer su autonomía digital y su confi anza en el uso de la tecnología.  
+ 
+ 
+Matriz de marco lógico  
+Impacto esperado del proyecto: El micro -proyecto busca generar un impacto social 
+positivo en los adultos mayores de Usaquén por medio del fortalecimiento de sus 
+habilidades digitales básicas y la reducción de la brecha tecnológica que existe entre 
+generaciones.  
+ConSentir con la tecnología  
+Facultad de Ingeniería  
+Programa de Ingeniería de Sistemas  
+Por medio de los talleres de acompañamiento tecnológico, se espera que los asistentes 
+desarrollen mayor confianza en el uso de dispositivos digitales como celulares y 
+computadores, mejorando su autonomía para realizar actividades de la cotidianidad como 
+lo es comunicarse con familiares, buscar información o realizar trámites digitales básicos.  
+Adicionalmente, este micro -proyecto busca contribuir con la disminución del aislamiento 
+social, generando espacios de interacción y aprendizaje colectivo entre los adultos mayores, 
+así se convierte a la tecnología en una herramienta que ayuda a fortalecer las relaciones 
+sociales, promover la participación activa y mejorar la calidad de vida de los adultos 
+mayores.  
+ 
+ 
+ Nivel  Descripción  Indicadores  Medios de verificación  
+Impacto  El impacto del proyecto 
+consiste en la reducción de 
+la brecha digital y del 
+aislamiento social de la 
+comunidad adultos 
+mayores de la localidad de 
+Usaquén mediante el 
+aprendizaje y uso básico 
+de tecnologías digitales en 
+los laboratorios de la 
+universidad.  El 80% del 
+curso se siente 
+más seguro 
+frente a temas 
+tecnológicos 
+además de 
+sentirse mejor 
+debido a las 
+relaciones 
+sociales 
+establecidas 
+durante el 
+curso  Realizar una evaluación 
+diagnostica para verificar el 
+nivel en el que llegan los 
+adultos mayores, Al final 
+del curso realizar una 
+evaluación parecida a la 
+diagnostica para ver su 
+mejoría  
+Resultados  1. Diagnóstico del nivel 
+tecnológico con el que 
+salen los adultos mayores. 
+2. Diseño de talleres 
+adaptados a las 
+necesidades de cada 
+adulto mayor.  
+3. Refuerzo del aprendizaje 
+mediante tareas y 
+ejercicios.  La evaluación 
+final del curso, 
+dejar toda la 
+documentació
+n del curso, 
+dejarles las 
+bases para 
+que ellos 
+puedan 
+continuar con 
+el aprendizaje  Registros de entrevistas, 
+materiales de los talleres, 
+listas de asistencia y 
+evidencias de actividades 
+realizadas.  
+ 
+ 
+    
+Organización jerárquica del proyecto  Indicadores  Verificación  
+Objetivos  
+ 
+ Objetivo 1: Conocer 
+cuáles son las 
+dificultades, miedos Al menos el 80 % de 
+los participantes 
+expresan sus Resumen escrito del 
+diagnóstico 
+ConSentir con la tecnología  
+Facultad de Ingeniería  
+Programa de Ingeniería de Sistemas  
+y necesidades frente 
+a la tecnología, para 
+trabajar desde ahí y 
+no desde supuestos.  dificultades, miedos 
+y necesidades reales 
+en las 
+conversaciones 
+iniciales.  
+ elaborado por el 
+equipo.  
+Objetivo 2: Enseñar 
+el uso básico del 
+celular y el 
+computador de 
+manera práctica y 
+paciente, aplicándolo 
+a cosas que 
+realmente usen en 
+su día a día 
+(llamadas, 
+WhatsApp, 
+búsquedas en 
+internet, YouTube y 
+trámites digitales).  Al menos el 70 % de 
+los participantes 
+realiza de forma 
+independiente las 
+funciones básicas 
+enseñadas.  Observación directa 
+durante las sesiones 
+y tareas prácticas.  
+ Objetivo 3: 
+Ayudarles a perder el 
+miedo a los 
+dispositivos y 
+explicarles cómo 
+evitar estafas o 
+riesgos en internet.  90 % recibe y 
+comprende las 
+recomendaciones de 
+seguridad digital.  Observación en 
+sesiones y 
+evaluación sobre la 
+seguridad digital.  
+ 
+Salidas/resultados  Resultado 1: 
+Diagnóstico 
+completado con las 
+necesidades, 
+dificultades y miedos 
+reales de los adultos 
+mayores 
+identificados.  
+ 
+Resultado 2: Talleres 
+prácticos de uso 
+básico de celular y 
+computador 
+diseñados e 
+implementados con 
+enfoque 
+participativo.  
+ 
+Resultado 3: Adultos 
+mayores 
+capacitados en 
+prevención de • Diagnóstico 
+terminado en las 
+primeras 2 semanas.  
+ 
+• Se realizan mínimo 
+7 talleres prácticos.  
+ 
+• Al menos el 70 % 
+aplica correctamente 
+las medidas de 
+seguridad en tareas 
+prácticas.  • Documento de 
+diagnóstico 
+entregado.  
+ 
+• Listas de asistencia 
+semanales.  
+ 
+• Material didáctico 
+de seguridad 
+entregado.  
+• Observación y 
+tareas prácticas 
+evaluadas.  
+ 
+ConSentir con la tecnología  
+Facultad de Ingeniería  
+Programa de Ingeniería de Sistemas  
+riesgos digitales y 
+con miedo reducido 
+a los dispositivos.  
+ 
+Actividades  Grupo de 
+actividades 1 : 
+Diagnóstico 
+tecnológico  Actividad 1.1 – Evaluación de uso básico 
+de dispositivos  
+Se realizarán ejercicios prácticos para 
+identificar el nivel tecnológico de los Adultos 
+mayores:  
+• Encender y apagar el celular  
+• Desbloquear el dispositivo  
+• Ajustar volumen y brillo  
+• Abrir aplicaciones básicas  
+En computador:  
+• Encender y apagar el equipo  
+• Usar el mouse y el teclado  
+• Abrir el navegador  
+Actividad 1.2 – Diagnóstico de 
+comunicación digital  
+Se realizarán actividades para evaluar 
+habilidades de comunicación:  
+En celular:  
+• Realizar una llamada  
+• Guardar un contacto  
+• Enviar un mensaje SMS o 
+WhatsApp  
+En computador:  
+• Identificar si tienen correo 
+electrónico  
+• Intentar ingresar a una cuenta de 
+correo  
+• Mandar un mensaje de correo  
+Actividad 1.3 – Diagnóstico de 
+navegación en internet  
+ConSentir con la tecnología  
+Facultad de Ingeniería  
+Programa de Ingeniería de Sistemas  
+Se realizarán ejercicios simples que 
+permitan identificar la familiaridad con 
+internet:  
+• Abrir Google  
+• Buscar una palabra o tema 
+sencillo  
+• Abrir un resultado de búsqueda  
+ 
+Grupo de 
+actividades 2 : 
+Adaptación al uso 
+del celular  Actividad 2.1 – Manejo básico del celular  
+Contenidos:  
+• Pantalla principal  
+• Iconos y aplicaciones  
+• Botones del dispositivo  
+• Ajustes básicos del teléfono  
+Ejercicios:  
+• Abrir aplicaciones  
+• Cambiar el fondo de pantalla  
+• Ajustar volumen y brillo  
+ 
+Actividad 2.2 – Gestión de contactos  
+Actividades prácticas:  
+• Crear un contacto nuevo  
+• Editar un contacto  
+• Buscar un contacto  
+• Eliminar contactos  
+ 
+Actividad 2.3 – Comunicación básica  
+• Ejercicios prácticos:  
+• Realizar llamadas  
+• Recibir llamadas  
+• Enviar mensajes de texto  
+• Escuchar mensajes de voz  
+ 
+Grupo de 
+actividades 3: Uso 
+de WhatsApp  Actividad 3.1 – Funciones básicas  
+Contenidos:  
+• Interfaz de WhatsApp  
+• Chats individuales  
+• Chats grupales  
+Ejercicios:  
+• Enviar mensajes  
+• Responder mensajes  
+• Enviar audios  
+ 
+Actividad 3.2 – Compartir contenido  
+Actividades:  
+• Enviar fotografías  
+• Enviar ubicación  
+ConSentir con la tecnología  
+Facultad de Ingeniería  
+Programa de Ingeniería de Sistemas  
+• Enviar archivos  
+ 
+Actividad 3.3 – Gestión de grupos  
+Actividades prácticas:  
+• Crear un grupo  
+• Agregar contactos  
+• Enviar mensajes al grupo  
+Se puede crear un grupo del taller para 
+practicar.  
+ 
+Grupo de 
+actividades 4: Uso 
+básico del 
+computador  Actividad 4.1 – Introducción al entorno 
+del computador  
+Contenidos:  
+• Escritorio  
+• Ventanas  
+• Uso del mouse  
+Ejercicios:  
+• Abrir programas  
+• Minimizar y cerrar ventanas  
+• Escribir texto sencillo  
+ 
+Actividad 4.2 – Uso del navegador  
+Actividades:  
+• Abrir Google Chrome o navegador 
+disponible  
+• Escribir una búsqueda  
+• Abrir páginas web  
+Ejemplos de búsqueda:  
+• Noticias  
+• Clima  
+• Música  
+ 
+ 
+Grupo de 
+actividades 5: 
+Redes sociales y 
+aplicaciones útiles  Actividad 5.1 – Introducción a redes 
+sociales  
+Plataformas a mostrar:  
+• Facebook  
+• YouTube  
+Contenidos:  
+• Qué son  
+• Para qué sirven  
+• Ejemplos de uso cotidiano  
+ 
+Actividad 5.2 – Uso básico de Facebook  
+Actividades:  
+• Crear cuenta (si es necesario)  
+• Buscar personas  
+• Enviar solicitud de amistad  
+ConSentir con la tecnología  
+Facultad de Ingeniería  
+Programa de Ingeniería de Sistemas  
+• Dar "me gusta" a publicaciones  
+ 
+Actividad 5.3 – Uso de YouTube  
+Ejercicios:  
+• Buscar videos  
+• Suscribirse a un canal  
+• Guardar videos  
+Ejemplos de búsqueda:  
+• Música  
+• Recetas  
+• Ejercicios  
+• Noticias  
+ 
+Actividad 5.4 – Uso de Google Maps  
+• buscar ubicaciones  
+• identificar lugares cercanos  
+• ver rutas  
+ 
+ 
+Grupo de 
+actividades 6: 
+Correo electrónico  Actividad 6.1 – Creación de cuenta  
+Actividades:  
+• Crear cuenta en Gmail  
+• Iniciar sesión  
+Actividad 6.2 – Uso del correo  
+Ejercicios:  
+• Enviar correo  
+• Responder correo  
+• Adjuntar archivo  
+Grupo de 
+actividades 7: 
+Seguridad digital  Actividad 7.1 – Identificación de riesgos  
+Temas:  
+• Mensajes falsos  
+• Enlaces sospechosos  
+• Estafas por WhatsApp  
+Actividad 7.2 – Buenas prácticas  
+Actividades:  
+• Reconocer mensajes fraudulentos  
+• No compartir contraseñas  
+• Verificar información  
+ConSentir con la tecnología  
+Facultad de Ingeniería  
+Programa de Ingeniería de Sistemas  
+Grupo de 
+actividades 8: 
+Aplicaciones útiles 
+para adultos 
+mayores  Actividad 8.1 – Aplicaciones de 
+información  
+Ejemplos:  
+• Aplicaciones de radio  
+• Aplicaciones de noticias  
+Actividad 8.2 – Aplicaciones de 
+entretenimiento  
+Ejemplos:  
+• Música  
+• Videos  
+• Juegos sencillos  
+Grupo de 
+actividades 9: 
+Evaluación práctica  Actividad 9.1 – Ejercicio final  
+Los Adultos Mayores deberán:  
+• Realizar una llamada  
+• Enviar un mensaje  
+• Buscar un video en YouTube  
+• Enviar un mensaje en WhatsApp  
+• Buscar una ubicación o dirección en 
+Google Maps.  
+• Realizar una búsqueda sencilla en 
+internet desde el navegador.  
+CALENDARIO DE EVALUACION PORSEMANAS:  
+ 
+ 
+Semana  Entregables  
+Semana 1  Entregable 1  
+Semana 2  Entregable 2  
+ 
+ 
+ 
+ 
+
+--- PPTX CONTENT ---
+
+
+
+
+
+
+✨  ConSentir con la Tecnología
+Adulto Mayor
+Usaquén · Adaptación y Redes Sociales
+📅  Martes 2 p.m.  |  Grupo 1
+
+  Sesión 1 – Introducción y Prueba Diagnóstica
+Instructores:
+Karol Vanessa Cárdenas Chavarrio   ·   Julián David Poveda Cristancho   ·   Jesús Daniel Torralba Cárdenas
+Universidad El Bosque  ·  Facultad de Ingeniería de Sistemas  ·  2026
+
+👋  ¡Hola! Somos su Equipo
+Programa ConSentir con la Tecnología · Universidad El Bosque
+
+
+🌸
+Karol Vanessa
+Cárdenas Chavarrio
+
+
+💜
+Julián David
+Poveda Cristancho
+
+
+🌟
+Jesús Daniel
+Torralba Cárdenas
+
+💜  Estamos aquí para acompañarles con cariño y paciencia · Sin afán · Con respeto
+
+
+
+📋  Orden del Día
+Esto es lo que haremos juntos hoy 😊
+
+1
+
+🌸  Bienvenida y presentación del equipo
+Nos conocemos y creamos un ambiente de confianza
+
+2
+
+🗣️  ¡Nos conocemos!
+Cada participante comparte quién es
+
+3
+
+🏆  Reglas de Oro
+Acordamos cómo trabajaremos juntos
+
+4
+
+📖  Introducción al taller
+¿Qué aprenderemos? ¿Para qué sirve la tecnología?
+
+5
+
+🔍  Prueba Diagnóstica
+Exploramos qué sabemos hoy sobre tecnología
+
+6
+🎉  Cierre y compromisos
+Acuerdos del grupo y próxima sesión
+
+✨  Nuestras Reglas de Oro
+Acordamos trabajar así juntos 💪
+
+
+🐢
+Sin afán
+Cada quien aprende
+a su propio ritmo.
+¡No hay prisa!
+
+
+🙋
+Preguntar está bien
+No existe la pregunta
+tonta. ¡Todo se puede
+preguntar!
+
+
+💪
+El error es aprendizaje
+Equivocarse hace parte
+del proceso.
+¡No pasa nada!
+
+
+🤝
+Nos ayudamos
+Entre todos nos
+apoyamos.
+¡Somos un equipo!
+
+
+😊
+Sin vergüenza
+Aquí nadie sabe más
+que nadie. Venimos a
+aprender juntos.
+
+
+🌈
+Con alegría
+El aprendizaje es
+más fácil cuando nos
+reímos juntos.
+
+Universidad El Bosque · Sesión 1 · ConSentir con la Tecnología · 2026
+
+📖  ¿Qué Vamos a Aprender?
+Este taller es para ustedes · A su ritmo · Con cariño
+Nuestro objetivo:
+Acompañar a los adultos mayores de Usaquén en el
+aprendizaje y uso de herramientas tecnológicas,
+para que se sientan más seguros, autónomos
+y conectados con su familia y comunidad. 💜
+
+Celular · WhatsApp · Llamadas · Fotos · Contactos
+
+Computador · Internet · Trámites digitales
+
+YouTube · Redes sociales · Aplicaciones útiles
+
+Seguridad digital · Evitar estafas en línea
+
+Correo electrónico · Comunicación digital
+
+
+🌟 ¿Cómo lo hacemos?
+✔️  Usando sus propios celulares
+✔️  Paso a paso, sin afán
+✔️  Con práctica real, no solo teoría
+✔️  Adaptado a sus necesidades
+
+Universidad El Bosque · Sesión 1 · 2026
+
+
+
+🌟  ¡Cuéntenos Quién Es Usted!
+Cada persona comparte con el grupo lo que desee: 😊
+
+
+😊
+¿Cuál es su nombre?
+
+
+🌟
+¿A qué se dedicó o se dedica?
+
+
+❤️
+¿Qué le gusta hacer en su
+tiempo libre?
+
+
+📱
+¿Tiene celular o computador?
+¿Los usa?
+
+
+👨‍👩‍👧
+¿Tiene familia cerca?
+¿Se comunica seguido?
+
+
+💭
+¿Qué espera aprender
+en este taller?
+
+💜  No hay respuestas incorrectas · Todos tenemos historias valiosas que contar
+
+
+
+🔍  Prueba Diagnóstica
+✅ ¡No hay respuestas malas!
+
+
+🎯  ¿Para qué sirve?
+Para conocer qué saben HOY sobre tecnología
+y diseñar las clases pensando en ustedes.
+
+
+📊  ¿Qué exploramos?
+Celular · Computador · Internet · WhatsApp
+Comunicación digital · Redes sociales
+
+
+🔄  ¿Y al final?
+Repetimos la prueba al cerrar el taller.
+¡Ustedes mismos verán cuánto aprendieron!
+
+
+🤗  ¿Cómo lo hacemos?
+Juntos, conversando y explorando.
+Nadie es juzgado. 💜
+
+Sus respuestas nos ayudan a preparar clases mejores para cada uno de ustedes ✨
+
+📱  ¿Cómo Es Su Relación con la Tecnología?
+Vamos a explorar juntos · Sin presión · Con curiosidad 😊
+
+
+📞
+¿Cuándo fue la última vez
+que usó el celular?
+
+
+💬
+¿Usa WhatsApp o envía
+mensajes a su familia?
+
+
+🌐
+¿Ha buscado algo
+en internet alguna vez?
+
+
+😰
+¿Qué es lo que más le da
+miedo de la tecnología?
+
+
+🙌
+¿Qué le gustaría
+aprender a hacer?
+
+
+👨‍👩‍👧
+¿Alguien le ha enseñado
+algo de tecnología?
+
+💜  Sus respuestas nos ayudan a enseñarles mejor · No hay respuestas incorrectas
+
+
+
+🗺️  Lo Que Aprenderemos Juntos
+Paso a paso · A su ritmo · Con todo nuestro apoyo 💜
+
+
+📱
+Celular
+básico
+Llamadas,
+contactos,
+cámara
+
+1
+
+
+💬
+WhatsApp
+Mensajes,
+audios,
+fotos y grupos
+
+2
+
+
+🌐
+Internet
+Buscar info,
+noticias
+y lugares
+
+3
+
+
+💻
+Computador
+Navegar,
+escribir,
+trámites
+
+4
+
+
+▶️
+YouTube
+& Apps
+Videos, radio
+y redes
+sociales
+
+5
+
+
+🔐
+Seguridad
+digital
+Evitar estafas
+en línea
+
+6
+
+
+📧
+Correo
+electrónico
+Gmail,
+correos,
+archivos
+
+7
+
+
+🏆
+Evaluación
+final
+¡Todo lo
+que aprendimos!
+
+8
+
+← HOY 🌟
+
+
+💬  Comunicación por WhatsApp: Toda la información del taller se enviará por el grupo · Solo contenido relacionado con el curso
+
+
+¡Gracias por estar aquí hoy!
+Hoy dieron el primer paso y eso es lo más importante. ¡Bienvenidos! 💜
+
+
+📅  Próxima sesión:
+Socialización resultados prueba diagnostica
+Aprenderemos a usar el celular paso a paso 📱
+(pantalla, botones, contactos, fotos y mucho más)
+También introducción al computador 💻
+
+
+Grupo de WhatsApp del taller 💬
+📌  Por ahí enviaremos TODA la información importante del taller (avisos, tareas, recordatorios)
+📌  Solo escribir cosas relacionadas con el curso · Ambiente de respeto y aprendizaje
+📌  Si tienen dudas entre sesiones, pueden escribirnos por el grupo  😊
+Universidad El Bosque  ·  ConSentir con la Tecnología  ·  2026
